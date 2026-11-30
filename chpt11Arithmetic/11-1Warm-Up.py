@@ -9,3 +9,11 @@ else:
     print("The 2 liter bottle holds more soda!")
 
 print("The six pack holds:", sixP)
+
+# redTeam = 12
+# blueTeam = 30
+
+blueTeam = 12
+redTeam = 30
+
+print("Red:", redTeam, "Blue:", blueTeam)
