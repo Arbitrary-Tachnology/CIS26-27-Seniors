@@ -88,3 +88,8 @@ print(destination[0] + " " + destination[7])
 name = "Ryan"
 print(name[len(name) - 1])
 
+#Unicode examples - CTRL + Command + Spacebar
+print(chr(127930))
+print(ord("⛄️"))
+print(chr(9733))
+print(ord("★"))
